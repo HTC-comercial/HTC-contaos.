@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTC – Contatos Comerciais</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --light: #c4d7e6;
+      --dark: #121e35;
+      --white: #ffffff;
+      --accent: #a0b8cc;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Barlow', sans-serif;
+      padding: 32px 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--dark);
+      border: 1px solid rgba(196, 215, 230, 0.18);
+      border-radius: 20px;
+      padding: 40px 32px 48px;
+      text-align: center;
+    }
+
+    .logo-area {
+      margin-bottom: 28px;
+    }
+
+    .logo-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border: 2px solid var(--light);
+      border-radius: 14px;
+      margin-bottom: 14px;
+    }
+
+    .logo-box span {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--light);
+      letter-spacing: 1px;
+    }
+
+    .title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.2;
+    }
+
+    .divider {
+      width: 40px;
+      height: 2px;
+      background: var(--light);
+      margin: 24px auto;
+      border-radius: 2px;
+      opacity: 0.5;
+    }
+
+    .contacts {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-btn {
+      display: block;
+      text-decoration: none;
+      background: rgba(196, 215, 230, 0.07);
+      border: 1px solid rgba(196, 215, 230, 0.22);
+      border-radius: 14px;
+      padding: 18px 20px;
+      transition: background 0.2s, border-color 0.2s, transform 0.15s;
+      cursor: pointer;
+    }
+
+    .contact-btn:hover {
+      background: rgba(196, 215, 230, 0.14);
+      border-color: rgba(196, 215, 230, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .contact-btn:active {
+      transform: translateY(0);
+    }
+
+    .dept {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .number {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 1px;
+    }
+
+    .wa-icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      font-size: 12px;
+      color: #5fdc8a;
+      opacity: 0.85;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .wa-icon svg {
+      flex-shrink: 0;
+    }
+
+    .footer {
+      margin-top: 36px;
+      font-size: 11px;
+      color: rgba(196, 215, 230, 0.3);
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="logo-area">
+      <div class="logo-box"><span>HTC</span></div>
+      <p class="title">Contatos Comerciais</p>
+      <p class="subtitle">Fale com o<br>departamento certo</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="contacts">
+
+      <a class="contact-btn" href="https://wa.me/5543991231314" target="_blank" rel="noopener">
+        <div class="dept">Administrador &amp; Marketing</div>
+        <div class="number">(43) 99123-1314</div>
+        <div class="wa-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#5fdc8a"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.855L.057 23.982l6.268-1.644A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.001-1.368l-.36-.214-3.721.976 1.001-3.651-.235-.374A9.818 9.818 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+          Abrir no WhatsApp
+        </div>
+      </a>
+
+      <a class="contact-btn" href="https://wa.me/5543991421805" target="_blank" rel="noopener">
+        <div class="dept">Departamento Financeiro</div>
+        <div class="number">(43) 99142-1805</div>
+        <div class="wa-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#5fdc8a"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.855L.057 23.982l6.268-1.644A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.001-1.368l-.36-.214-3.721.976 1.001-3.651-.235-.374A9.818 9.818 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+          Abrir no WhatsApp
+        </div>
+      </a>
+
+      <a class="contact-btn" href="https://wa.me/5543988229378" target="_blank" rel="noopener">
+        <div class="dept">Compras &amp; Vendas</div>
+        <div class="number">(43) 98822-9378</div>
+        <div class="wa-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#5fdc8a"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.855L.057 23.982l6.268-1.644A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.001-1.368l-.36-.214-3.721.976 1.001-3.651-.235-.374A9.818 9.818 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/></svg>
+          Abrir no WhatsApp
+        </div>
+      </a>
+
+    </div>
+
+    <div class="footer">HTC © 2026</div>
+  </div>
+
+</body>
+</html>
